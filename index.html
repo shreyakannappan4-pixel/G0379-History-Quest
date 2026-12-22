@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <meta name="description" content="History Quest — a 2D history adventure game project.">
+    <title>History Quest</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <a class="wordmark" href="./" aria-label="History Quest home">
+          <span class="wordmark-icon" aria-hidden="true">H</span>
+          <span>History <span class="wordmark-accent">Quest</span></span>
+        </a>
+        <p class="project-label">A journey through time</p>
+      </header>
+
+      <section class="game-frame" aria-label="Game area">
+        <canvas
+          id="game-canvas"
+          width="960"
+          height="540"
+          aria-label="History Quest game canvas"
+          role="img"
+        >
+          Your browser does not support the HTML canvas element.
+        </canvas>
+      </section>
+
+      <footer class="game-footer">
+        <span>HISTORY QUEST</span>
+        <span>Game project starter</span>
+      </footer>
+    </main>
+  </body>
+</html>

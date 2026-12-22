@@ -1,0 +1,112 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #111827;
+  color: #f5f0e6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgb(54 65 77 / 45%), transparent 58%),
+    #111827;
+}
+
+.game-shell {
+  width: min(100%, 1040px);
+}
+
+.game-header,
+.game-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-header {
+  margin-bottom: 18px;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.wordmark-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #d5ad68;
+  border-radius: 10px;
+  color: #e7c98e;
+  font-family: Georgia, serif;
+  font-size: 21px;
+}
+
+.wordmark-accent {
+  color: #e7c98e;
+}
+
+.project-label,
+.game-footer {
+  color: #9ba3ae;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-label {
+  margin: 0;
+}
+
+.game-frame {
+  overflow: hidden;
+  border: 1px solid rgb(231 201 142 / 28%);
+  border-radius: 14px;
+  background: #17212b;
+  box-shadow: 0 24px 70px rgb(0 0 0 / 35%);
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.game-footer {
+  margin-top: 14px;
+  font-size: 10px;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .project-label {
+    max-width: 110px;
+    text-align: right;
+    line-height: 1.5;
+  }
+}
